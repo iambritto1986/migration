@@ -1,0 +1,7 @@
+# Never commit private conversation archives, SQLite databases, or .env vaults to Git!
+archives/
+*.zip
+*.tar.gz
+*.7z
+backup_manifest.json
+.env*
